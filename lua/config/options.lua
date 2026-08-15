@@ -9,3 +9,5 @@ vim.g.autoformat = false
 -- Only use Prettier when the project has a Prettier config it can discover.
 vim.g.lazyvim_prettier_needs_config = true
 vim.opt.termguicolors = true
+
+vim.env.PATH = vim.env.PATH .. ":/opt/homebrew/bin"
